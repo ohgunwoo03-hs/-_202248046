@@ -1,0 +1,11 @@
+/raw/
+.venv/
+venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+.DS_Store
+
+# Local harness evidence
+/results/*.log*
+/results/*.evidence.json*
